@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, its documentation, its agent skills, or its statutory reference data, please cite it as below."
+type: software
+title: "fisca-v2-free: Local-first Canadian tax preparation and bookkeeping toolkit"
+abstract: "A public, local-first, cross-harness toolkit for Canadian sole-proprietor bookkeeping and tax preparation review. It ships a command-line interface, Excel review workbooks, statutory tables for Canada (federal), Quebec, and Ontario, and a universal agent skill that works with any AI model harness or with no AI at all. Not tax, accounting, or legal advice."
+authors:
+  - name: "Mr-Godot"
+version: 2.0.0
+repository-code: "https://github.com/Mr-Godot/fisca-v2-free"
+url: "https://github.com/Mr-Godot/fisca-v2-free"
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-SA-4.0
+keywords:
+  - tax
+  - canada
+  - quebec
+  - ontario
+  - bookkeeping
+  - self-employment
+  - local-first
+  - privacy
+  - agent-skill
+  - cli

@@ -1,0 +1,74 @@
+fisca-v2-free
+Copyright (c) 2026 Mr-Godot
+https://github.com/Mr-Godot/fisca-v2-free
+
+Required Notice: Copyright (c) 2026 Mr-Godot (https://github.com/Mr-Godot/fisca-v2-free)
+
+This product includes:
+  * Source code licensed under the PolyForm Noncommercial License 1.0.0.
+  * Documentation, agent skills, synthetic examples, and statutory reference
+    data licensed under CC BY-NC-SA 4.0.
+See LICENSE for the full terms and the Additional Permission for personal
+and own-business tax preparation.
+
+Official tax forms, guides, and publications are Crown material owned by
+the Canada Revenue Agency, Revenu Quebec, and provincial governments. This
+project links to them and does not redistribute them.
+
+THIS SOFTWARE IS NOT TAX, ACCOUNTING, OR LEGAL ADVICE. See DISCLAIMER.md.
+
+
+HOW TO GIVE ATTRIBUTION
+=======================
+
+Every reuse must keep the Required Notice line above and a link to the
+repository. Use the form that fits your situation.
+
+1. Software (forks, redistributed copies, derived tools)
+   Keep LICENSE and NOTICE unchanged in the root of your copy, and add
+   this line to your README:
+
+     Based on fisca-v2-free by Mr-Godot
+     (https://github.com/Mr-Godot/fisca-v2-free), PolyForm Noncommercial
+     1.0.0 and CC BY-NC-SA 4.0.
+
+   If you changed anything, say so ("Modified from fisca-v2-free ...").
+
+2. Articles, blog posts, videos, courses, and academic work
+   Cite the project using CITATION.cff. Plain-text form:
+
+     Mr-Godot. fisca-v2-free (Version 2.0.0) [Computer software].
+     https://github.com/Mr-Godot/fisca-v2-free
+
+   BibTeX form:
+
+     @software{fiscav2free,
+       author  = {{Mr-Godot}},
+       title   = {fisca-v2-free},
+       version = {2.0.0},
+       url     = {https://github.com/Mr-Godot/fisca-v2-free}
+     }
+
+3. AI agent skills, prompts, and harness rules
+   When you copy or adapt SKILL.md, AGENTS.md, CLAUDE.md, GEMINI.md, or
+   .cursor/rules/fisca.mdc, keep this line at the top or bottom of the
+   adapted file:
+
+     Adapted from fisca-v2-free by Mr-Godot
+     (https://github.com/Mr-Godot/fisca-v2-free), CC BY-NC-SA 4.0.
+
+   Share your adapted skill under CC BY-NC-SA 4.0 as well.
+
+4. Statutory reference data (fisca_free/data/)
+   Credit the dataset and keep the "sources" fields that point to the
+   official CRA, Revenu Quebec, and provincial publications:
+
+     Statutory tables from fisca-v2-free by Mr-Godot
+     (https://github.com/Mr-Godot/fisca-v2-free), CC BY-NC-SA 4.0.
+     Values compiled from official government publications.
+
+COMMERCIAL USE
+==============
+Accounting practices, paid tax preparation, paid SaaS or hosted services,
+and paid redistribution need a separate commercial license. Open an issue
+at https://github.com/Mr-Godot/fisca-v2-free/issues to ask.

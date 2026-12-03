@@ -1,0 +1,32 @@
+---
+description: fisca-v2-free Canadian bookkeeping and tax preparation review. Apply when working with fisca profiles, transaction CSVs, review workbooks, statutory tax tables, or the fisca CLI.
+globs: "**/fisca-profile.json,**/transactions*.csv,fisca_free/**,examples/**"
+alwaysApply: false
+---
+
+# fisca-v2-free rules for Cursor
+
+Read `SKILL.md` first (repository root, or `.agents/skills/fisca-v2-free/SKILL.md` in an installed workspace). It is the canonical skill. If this rule and `SKILL.md` disagree, `SKILL.md` wins.
+
+## CLI contract
+
+Use only: `fisca`, `fisca init DIR`, `fisca setup DIR`, `fisca jurisdictions --json`, `fisca forms --jurisdiction CODE [--year YYYY] --json`, `fisca check [WORKSPACE] --json`, `fisca compute [WORKSPACE] --json`, `fisca workbook [WORKSPACE] --out workbooks/review-2025.xlsx`, `fisca privacy-scan PATH [PATH ...]`, `fisca doctor`.
+
+`--transactions` defaults to `inputs/transactions.csv` (fallback: `transactions.csv` at the workspace root). Review flag severities are `error`, `warning`, and `info`; `fisca check` exits 1 only on an `error` flag. `fisca privacy-scan` exits 1 on findings or skipped files.
+
+## Rules
+
+- Not tax advice. Before the first numeric answer, tell the person to verify every number against official CRA / Revenu Quebec / provincial forms or with a CPA.
+- Let the CLI compute. Never invent rates, thresholds, or form lines.
+- Never pass `--plugins DIR` without explicit user confirmation of the directory. Plugins run as local Python code.
+- Never edit `fisca_free/data/` without a primary-source URL and tests.
+- Use `Decimal` for money in code.
+
+## Privacy
+
+- Files you read are sent to the configured model. Ask before opening real tax files; prefer `fisca compute --json` summaries.
+- Run `fisca privacy-scan` before quoting content. Never echo SINs, card numbers, or account numbers.
+- Do not add real tax files to the Cursor index; keep workspaces outside the repository or in `.cursorignore`.
+
+---
+Part of fisca-v2-free by Mr-Godot (https://github.com/Mr-Godot/fisca-v2-free), CC BY-NC-SA 4.0.

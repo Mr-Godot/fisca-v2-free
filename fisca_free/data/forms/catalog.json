@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "note": "Official government forms are owned by the Crown (CRA / Revenu Quebec / provincial ministries). Download blank official forms directly from the official URLs below.",
+  "forms": [
+    {
+      "code": "T1",
+      "jurisdiction": "CA-FED",
+      "authority": "CRA",
+      "title": "Income Tax and Benefit Return (T1 General)",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+      "key_lines": {
+        "13500": "Net business income (from T2125 line 9946)",
+        "15000": "Total income",
+        "22200": "Deduction for CPP/QPP contributions on self-employment income (half of base, first enhanced, and CPP2/QPP2)",
+        "22300": "Deduction for QPIP premiums on self-employment income (Quebec residents)",
+        "23600": "Net income",
+        "26000": "Taxable income",
+        "30000": "Basic personal amount",
+        "31000": "Base CPP or QPP contributions through self-employment",
+        "44000": "Refundable Quebec abatement (16.5% of basic federal tax, Quebec residents)"
+      }
+    },
+    {
+      "code": "T2125",
+      "jurisdiction": "CA-FED",
+      "authority": "CRA",
+      "title": "Statement of Business or Professional Activities",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2125.html",
+      "key_lines": {
+        "8000": "Adjusted gross sales",
+        "8299": "Gross business income",
+        "8521": "Advertising",
+        "8523": "Meals and entertainment (50% federal limit)",
+        "8690": "Insurance",
+        "8810": "Office expenses",
+        "8811": "Office stationery and supplies",
+        "8860": "Legal, accounting, and other professional fees",
+        "8910": "Rent",
+        "9220": "Utilities / telephone / internet",
+        "9270": "Other expenses (software subscriptions, SaaS, hosting)",
+        "9281": "Motor vehicle expenses (business-use share)",
+        "9936": "Capital cost allowance (CCA)",
+        "9369": "Net income (loss) before business-use-of-home expenses",
+        "9945": "Business-use-of-home expenses",
+        "9946": "Net income (loss) (flows to T1 line 13500)"
+      }
+    },
+    {
+      "code": "SCHEDULE-8",
+      "jurisdiction": "CA-FED",
+      "authority": "CRA",
+      "title": "Schedule 8 - CPP / QPP Contributions on Self-Employment and Other Earnings",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+      "key_lines": {
+        "22200": "Deduction for self-employed CPP/QPP contributions, including CPP2/QPP2",
+        "31000": "Non-refundable tax credit for base CPP/QPP"
+      }
+    },
+    {
+      "code": "GST34",
+      "jurisdiction": "CA-FED",
+      "authority": "CRA",
+      "title": "GST/HST Return for Registrants",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/complete-file-return-business-activity.html",
+      "key_lines": {
+        "101": "Sales and other revenue",
+        "105": "Total GST/HST and adjustments collected or collectible",
+        "108": "Total input tax credits (ITCs) and adjustments",
+        "109": "Net tax (line 105 minus line 108)"
+      }
+    },
+    {
+      "code": "TP-1",
+      "jurisdiction": "CA-QC",
+      "authority": "Revenu Quebec",
+      "title": "Quebec Income Tax Return (TP-1.D-V)",
+      "official_url": "https://www.revenuquebec.ca/en/online-services/forms-and-publications/current-details/tp-1-d-v/",
+      "key_lines": {
+        "164": "Business income (from Schedule L / TP-80)",
+        "199": "Total income",
+        "201": "Deduction for workers (6% up to annual cap)",
+        "248": "Deduction for QPP and QPIP self-employment contributions",
+        "275": "Net income",
+        "299": "Taxable income",
+        "350": "Basic personal amount",
+        "439": "QPIP premium on income from self-employment (Schedule R)",
+        "445": "QPP contribution on income from self-employment (Schedule U / LE-35)",
+        "446": "Contribution to the Health Services Fund (Schedule F)",
+        "450": "Total income tax and contributions"
+      }
+    },
+    {
+      "code": "TP-80",
+      "jurisdiction": "CA-QC",
+      "authority": "Revenu Quebec",
+      "title": "Business or Professional Income and Expenses (TP-80-V)",
+      "official_url": "https://www.revenuquebec.ca/en/online-services/forms-and-publications/current-details/tp-80-v/",
+      "key_lines": {
+        "110": "Gross business income",
+        "218": "Meals and entertainment (lesser of 50% and annual sales cap per IN-155-V)",
+        "240": "Capital cost allowance (CCA)",
+        "502": "Home office heating and lighting (no 50% cap)",
+        "505_522": "Other home office expenses (capped at 50% of business share in Quebec)",
+        "264": "Net business income"
+      }
+    },
+    {
+      "code": "FPZ-500",
+      "jurisdiction": "CA-QC",
+      "authority": "Revenu Quebec",
+      "title": "GST/HST and QST Return (FPZ-500-V)",
+      "official_url": "https://www.revenuquebec.ca/en/online-services/forms-and-publications/current-details/fpz-500-v/",
+      "key_lines": {
+        "101": "Total supplies (sales)",
+        "103": "GST/HST collected or collectible",
+        "106": "GST/HST input tax credits (ITCs)",
+        "109": "Net GST/HST",
+        "203": "QST collected or collectible (9.975%)",
+        "206": "QST input tax refunds (ITRs)",
+        "209": "Net QST"
+      }
+    },
+    {
+      "code": "ON428",
+      "jurisdiction": "CA-ON",
+      "authority": "CRA / Ontario",
+      "title": "Ontario Tax (Form 5006-C)",
+      "official_url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+      "key_lines": {
+        "58040": "Ontario basic personal amount",
+        "TAX_ON_INCOME": "Ontario tax on taxable income (5 brackets; fisca label, not an official line number)",
+        "61_63": "Ontario surtax (20% over tier 1 + 36% over tier 2)",
+        "OHP": "Ontario Health Premium ($0 to $900 by taxable income)"
+      }
+    }
+  ]
+}

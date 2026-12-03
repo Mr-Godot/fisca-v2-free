@@ -1,0 +1,11 @@
+date,description,amount,kind,category,currency,fx_rate,business_share,gst,qst,hst,receipt,notes
+2025-01-31,Consulting invoice ON-2025-001 (Example Ontario Client Inc.),15000.00,income,fees,CAD,,1.00,0.00,0.00,1950.00,,13% HST collected
+2025-02-15,Design software annual plan (Example SaaS Inc.),600.00,expense,software,CAD,,1.00,0.00,0.00,78.00,REC-2025-001,13% HST ITC
+2025-03-31,Consulting invoice ON-2025-002 (Example Ontario Client Inc.),18000.00,income,fees,CAD,,1.00,0.00,0.00,2340.00,,13% HST collected
+2025-04-10,Office stationery (Example Supply Co.),250.00,expense,supplies,CAD,,1.00,0.00,0.00,32.50,REC-2025-002,13% HST ITC
+2025-05-15,Client coffee and lunch (Example Cafe),180.00,expense,meals,CAD,,1.00,0.00,0.00,23.40,REC-2025-003,50% federal limit applies
+2025-06-30,Consulting invoice ON-2025-003 (Example Toronto Corp.),20000.00,income,fees,CAD,,1.00,0.00,0.00,2600.00,,13% HST collected
+2025-08-01,Internet service annual total (Example Fiber Co.),1000.00,expense,internet,CAD,,0.60,0.00,0.00,130.00,REC-2025-004,60% business share
+2025-09-30,Consulting invoice ON-2025-004 (Example Toronto Corp.),17000.00,income,fees,CAD,,1.00,0.00,0.00,2210.00,,13% HST collected
+2025-10-20,Annual bookkeeping check (Example CPA Firm),500.00,expense,professional_fees,CAD,,1.00,0.00,0.00,65.00,REC-2025-005,13% HST ITC
+2025-11-15,Business liability policy (Example Mutual Co.),450.00,expense,insurance,CAD,,1.00,0.00,0.00,0.00,REC-2025-006,Exempt insurance premium

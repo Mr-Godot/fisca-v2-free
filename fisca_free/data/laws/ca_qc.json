@@ -1,0 +1,92 @@
+{
+  "jurisdiction": "CA-QC",
+  "name": "Quebec (Revenu Quebec)",
+  "currency": "CAD",
+  "sales_tax": {"type": "GST+QST", "gst_rate": "0.05", "qst_rate": "0.09975", "combined_rate": "0.14975"},
+  "federal_abatement_rate": "0.165",
+  "workers_deduction_rate": "0.06",
+  "qpip_min_income": "2000",
+  "tp80_home_office_limit_rate": "0.50",
+  "tp80_meals_ceiling": {"low_to": "32500", "low_rate": "0.02", "fixed": "650", "high_from": "52000", "high_rate": "0.0125"},
+  "sources": {
+    "tp1": "Revenu Quebec TP-1.D-V Income Tax Return and Guide TP-1.G-V, https://www.revenuquebec.ca/en/online-services/forms-and-publications/",
+    "tp80": "Revenu Quebec Guide IN-155-V Business and Professional Income and Form TP-80-V, https://www.revenuquebec.ca/en/online-services/forms-and-publications/current-details/in-155-v/",
+    "qpp": "Retraite Quebec / Revenu Quebec LE-35-V and Schedule U (TP-1.D.U-V), https://www.revenuquebec.ca/en/businesses/source-deductions-and-employer-contributions/calculating-source-deductions-and-employer-contributions/quebec-pension-plan-qpp-contributions/",
+    "qpip": "Revenu Quebec Schedule R (TP-1.D.R-V) QPIP Premium, https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/completing-your-income-tax-return/line-by-line-help/400-to-447-income-tax-and-contributions/line-439/",
+    "hsf": "Revenu Quebec Schedule F (TP-1.D.F-V) Contribution to the Health Services Fund, https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/completing-your-income-tax-return/line-by-line-help/400-to-447-income-tax-and-contributions/line-446/"
+  },
+  "years": {
+    "2018": {
+      "brackets": [["43055", "0.15"], ["86105", "0.20"], ["104765", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.15",
+      "bpa": "15012",
+      "workers_max": "1150",
+      "qpp": {"ympe": "55900", "exemption": "3500", "base_se": "0.108", "first_se": "0", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00973", "max_insurable": "74000", "deduction_share": "0.43679"},
+      "hsf": {"first": "14665", "second": "50985", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2019": {
+      "brackets": [["43790", "0.15"], ["87575", "0.20"], ["106555", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.15",
+      "bpa": "15269",
+      "workers_max": "1170",
+      "qpp": {"ympe": "57400", "exemption": "3500", "base_se": "0.108", "first_se": "0.003", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00934", "max_insurable": "76500", "deduction_share": "0.43683"},
+      "hsf": {"first": "14915", "second": "51855", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2020": {
+      "brackets": [["44545", "0.15"], ["89080", "0.20"], ["108390", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.15",
+      "bpa": "15532",
+      "workers_max": "1190",
+      "qpp": {"ympe": "58700", "exemption": "3500", "base_se": "0.108", "first_se": "0.006", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00878", "max_insurable": "78500", "deduction_share": "0.43736"},
+      "hsf": {"first": "15170", "second": "52745", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2021": {
+      "brackets": [["45105", "0.15"], ["90200", "0.20"], ["109755", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.15",
+      "bpa": "15728",
+      "workers_max": "1205",
+      "qpp": {"ympe": "61600", "exemption": "3500", "base_se": "0.108", "first_se": "0.010", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00878", "max_insurable": "83500", "deduction_share": "0.43736"},
+      "hsf": {"first": "15360", "second": "53410", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2022": {
+      "brackets": [["46295", "0.15"], ["92580", "0.20"], ["112655", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.15",
+      "bpa": "16143",
+      "workers_max": "1235",
+      "qpp": {"ympe": "64900", "exemption": "3500", "base_se": "0.108", "first_se": "0.015", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00878", "max_insurable": "88000", "deduction_share": "0.43736"},
+      "hsf": {"first": "15765", "second": "54820", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2023": {
+      "brackets": [["49275", "0.14"], ["98540", "0.19"], ["119910", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.14",
+      "bpa": "17183",
+      "workers_max": "1315",
+      "qpp": {"ympe": "66600", "exemption": "3500", "base_se": "0.108", "first_se": "0.020", "yampe": null, "second_se": null},
+      "qpip": {"rate": "0.00878", "max_insurable": "91000", "deduction_share": "0.43736"},
+      "hsf": {"first": "16780", "second": "58350", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2024": {
+      "brackets": [["51780", "0.14"], ["103545", "0.19"], ["126000", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.14",
+      "bpa": "18056",
+      "workers_max": "1380",
+      "qpp": {"ympe": "68500", "exemption": "3500", "base_se": "0.108", "first_se": "0.020", "yampe": "73200", "second_se": "0.08"},
+      "qpip": {"rate": "0.00878", "max_insurable": "94000", "deduction_share": "0.43736"},
+      "hsf": {"first": "17630", "second": "61315", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    },
+    "2025": {
+      "brackets": [["53255", "0.14"], ["106495", "0.19"], ["129590", "0.24"], [null, "0.2575"]],
+      "credit_rate": "0.14",
+      "bpa": "18571",
+      "workers_max": "1420",
+      "qpp": {"ympe": "71300", "exemption": "3500", "base_se": "0.108", "first_se": "0.020", "yampe": "81200", "second_se": "0.08"},
+      "qpip": {"rate": "0.00878", "max_insurable": "98000", "deduction_share": "0.43736"},
+      "hsf": {"first": "18130", "second": "63060", "rate": "0.01", "low_max": "150", "base": "150", "high_max": "1000"}
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "CRA Guide T4002 Chapter 4 Capital Cost Allowance (CCA) and Income Tax Regulations Schedule II, https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes.html",
+  "classes": {
+    "8": {"rate": "0.20", "half_year_rule": true, "aiip_multiplier": "1.5", "description": "Office furniture, appliances, tools over $500, cameras, and general equipment not in another class."},
+    "10": {"rate": "0.30", "half_year_rule": true, "aiip_multiplier": "1.5", "description": "Motor vehicles and general-purpose electronic equipment (not passenger vehicles over luxury cap)."},
+    "10.1": {"rate": "0.30", "half_year_rule": true, "aiip_multiplier": "1.5", "description": "Passenger vehicles exceeding the prescribed capital cost ceiling ($37,000 before tax for 2024/2025)."},
+    "12": {"rate": "1.00", "half_year_rule": false, "aiip_multiplier": "1.0", "description": "Application computer software (not systems software) and tools costing under $500."},
+    "50": {"rate": "0.55", "half_year_rule": true, "aiip_multiplier": "1.5", "description": "General-purpose electronic data-processing equipment (computers, laptops, monitors) and systems software."},
+    "54": {"rate": "0.30", "half_year_rule": false, "aiip_multiplier": "1.0", "description": "Zero-emission passenger vehicles (up to $61,000 before tax for 2024/2025; first-year enhanced rate subject to statutory phase-down)."}
+  }
+}

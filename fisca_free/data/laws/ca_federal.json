@@ -1,0 +1,87 @@
+{
+  "jurisdiction": "CA-FED",
+  "name": "Canada (Federal - CRA)",
+  "currency": "CAD",
+  "gst_rate": "0.05",
+  "quebec_abatement_rate": "0.165",
+  "sources": {
+    "brackets": "CRA T1 Federal Income Tax Rates (5005-R / 5000-R), https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html",
+    "bpa": "CRA Federal Worksheet 5000-D1 Line 30000 Basic Personal Amount, https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+    "cpp": "CRA Canada Pension Plan (CPP and CPP2) contribution rates and maximums, https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "t2125": "CRA Guide T4002 Self-employed Business, Professional, Commission, Farming, and Fishing Income, https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002.html"
+  },
+  "years": {
+    "2018": {
+      "brackets": [["46605", "0.15"], ["93208", "0.205"], ["144489", "0.26"], ["205842", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "11809",
+      "bpa_min": "11809",
+      "bpa_from": "144489",
+      "bpa_to": "205842",
+      "cpp": {"ympe": "55900", "exemption": "3500", "base_se": "0.099", "first_se": "0", "yampe": null, "second_se": null}
+    },
+    "2019": {
+      "brackets": [["47630", "0.15"], ["95259", "0.205"], ["147667", "0.26"], ["210371", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "12069",
+      "bpa_min": "12069",
+      "bpa_from": "147667",
+      "bpa_to": "210371",
+      "cpp": {"ympe": "57400", "exemption": "3500", "base_se": "0.099", "first_se": "0.003", "yampe": null, "second_se": null}
+    },
+    "2020": {
+      "brackets": [["48535", "0.15"], ["97069", "0.205"], ["150473", "0.26"], ["214368", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "13229",
+      "bpa_min": "12298",
+      "bpa_from": "150473",
+      "bpa_to": "214368",
+      "cpp": {"ympe": "58700", "exemption": "3500", "base_se": "0.099", "first_se": "0.006", "yampe": null, "second_se": null}
+    },
+    "2021": {
+      "brackets": [["49020", "0.15"], ["98040", "0.205"], ["151978", "0.26"], ["216511", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "13808",
+      "bpa_min": "12421",
+      "bpa_from": "151978",
+      "bpa_to": "216511",
+      "cpp": {"ympe": "61600", "exemption": "3500", "base_se": "0.099", "first_se": "0.010", "yampe": null, "second_se": null}
+    },
+    "2022": {
+      "brackets": [["50197", "0.15"], ["100392", "0.205"], ["155625", "0.26"], ["221708", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "14398",
+      "bpa_min": "12719",
+      "bpa_from": "155625",
+      "bpa_to": "221708",
+      "cpp": {"ympe": "64900", "exemption": "3500", "base_se": "0.099", "first_se": "0.015", "yampe": null, "second_se": null}
+    },
+    "2023": {
+      "brackets": [["53359", "0.15"], ["106717", "0.205"], ["165430", "0.26"], ["235675", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "15000",
+      "bpa_min": "13521",
+      "bpa_from": "165430",
+      "bpa_to": "235675",
+      "cpp": {"ympe": "66600", "exemption": "3500", "base_se": "0.099", "first_se": "0.020", "yampe": null, "second_se": null}
+    },
+    "2024": {
+      "brackets": [["55867", "0.15"], ["111733", "0.205"], ["173205", "0.26"], ["246752", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.15",
+      "bpa_max": "15705",
+      "bpa_min": "14156",
+      "bpa_from": "173205",
+      "bpa_to": "246752",
+      "cpp": {"ympe": "68500", "exemption": "3500", "base_se": "0.099", "first_se": "0.020", "yampe": "73200", "second_se": "0.08"}
+    },
+    "2025": {
+      "brackets": [["57375", "0.145"], ["114750", "0.205"], ["177882", "0.26"], ["253414", "0.29"], [null, "0.33"]],
+      "credit_rate": "0.145",
+      "bpa_max": "16129",
+      "bpa_min": "14538",
+      "bpa_from": "177882",
+      "bpa_to": "253414",
+      "cpp": {"ympe": "71300", "exemption": "3500", "base_se": "0.099", "first_se": "0.020", "yampe": "81200", "second_se": "0.08"}
+    }
+  }
+}

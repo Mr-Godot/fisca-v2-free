@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "jurisdiction": "CA-ON",
+  "tax_year": 2025,
+  "filing_type": "sole_proprietor",
+  "gst_hst_qst_registered": true,
+  "home_office": true,
+  "vehicle": false,
+  "cca_enabled": false,
+  "multi_currency": false,
+  "harness": "standalone-cli",
+  "disclaimer_accepted": true,
+  "created_at": "2025-01-01",
+  "home_office_details": {
+    "business_share": "0.10",
+    "heating": "800.00",
+    "electricity": "1000.00",
+    "rent": "24000.00"
+  }
+}

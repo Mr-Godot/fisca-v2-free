@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex, nofollow">
+<title>Fisca v2 Free setup</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="setup.css">
+<script src="setup.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to setup</a>
+
+<header class="top">
+<div class="top-in">
+<div class="brand">
+<span class="logo" aria-hidden="true">F</span>
+<span class="brand-name">Fisca <span class="brand-sub">v2 Free</span></span>
+<span class="chip" id="version" hidden></span>
+</div>
+<div class="top-right">
+<span class="chip chip-local" id="mode-chip">Local only</span>
+<div class="theme" role="group" aria-label="Colour theme">
+<button type="button" data-theme-set="auto" aria-pressed="true">Auto</button>
+<button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+<button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+</div>
+</header>
+
+<noscript><p class="noscript">This setup page needs its bundled local script. You can also run <code>fisca init</code> in a terminal.</p></noscript>
+
+<main id="main" class="shell">
+<div class="wizard">
+
+<nav aria-label="Setup steps">
+<ol class="steps" id="steps">
+<li><button type="button" class="step-btn" data-goto="1" aria-current="step"><span class="n">1</span><span class="t">Disclaimer</span></button></li>
+<li><button type="button" class="step-btn" data-goto="2" disabled><span class="n">2</span><span class="t">Jurisdiction</span></button></li>
+<li><button type="button" class="step-btn" data-goto="3" disabled><span class="n">3</span><span class="t">Sales tax</span></button></li>
+<li><button type="button" class="step-btn" data-goto="4" disabled><span class="n">4</span><span class="t">Deductions</span></button></li>
+<li><button type="button" class="step-btn" data-goto="5" disabled><span class="n">5</span><span class="t">Harness</span></button></li>
+<li><button type="button" class="step-btn" data-goto="6" disabled><span class="n">6</span><span class="t">Save</span></button></li>
+</ol>
+</nav>
+
+<form id="setup-form" class="card" novalidate autocomplete="off">
+
+<section class="panel" data-step="1" aria-labelledby="h-1">
+<p class="eyebrow">Step 1 of 6</p>
+<h1 id="h-1" tabindex="-1">Set up your Fisca workspace</h1>
+<p class="lede">A short, private setup for your Canadian bookkeeping and tax estimates. Six steps produce one small file: <code>fisca-profile.json</code>.</p>
+<ul class="facts">
+<li><strong>Runs on this computer only</strong><span>This page loads no remote scripts, fonts or trackers. Nothing leaves your machine.</span></li>
+<li><strong>An estimate, not a filing</strong><span>Fisca prepares figures for you to verify. It never files anything.</span></li>
+<li><strong>You stay in control</strong><span>Review the profile before you save it. You can change it at any time.</span></li>
+</ul>
+<div class="disclaimer" role="group" aria-labelledby="disc-h">
+<p class="disc-label">Mandatory disclaimer</p>
+<h2 id="disc-h">Not tax advice</h2>
+<p id="disclaimer-text">NOT TAX ADVICE. Fisca v2 Free is an unofficial estimating tool provided AS IS, without warranty of any kind. Its authors are not accountants. Results may be incomplete or wrong; verify every figure against official CRA / Revenu Quebec / provincial forms or consult a licensed professional before filing. You remain solely responsible for your tax filings, sales tax remittances, and record keeping. Statutory tables are loaded from the bundled JSON files; rules that are not modeled (for example, refundable credits, carry-forwards, or province-specific reductions) are not included in the estimate. All processing happens locally on your machine; nothing is sent over the network.</p>
+<label class="accept">
+<input type="checkbox" id="accept" name="disclaimer_accepted">
+<span>I have read the disclaimer. I understand that Fisca is not professional advice, that its authors are not accountants, and that it comes with no warranty.</span>
+</label>
+</div>
+</section>
+
+<section class="panel" data-step="2" aria-labelledby="h-2" hidden>
+<p class="eyebrow">Step 2 of 6</p>
+<h1 id="h-2" tabindex="-1">Jurisdiction and tax year</h1>
+<p class="lede">Choose where you file and the year you are preparing.</p>
+<fieldset class="group">
+<legend>Jurisdiction</legend>
+<div class="cards" id="jurisdictions"></div>
+<p class="note" id="plugin-note">Need another province or territory? Fisca loads jurisdictions as plugins. Follow <code>docs/ADD_JURISDICTION.md</code>, then start setup with <code>fisca --plugins DIR setup</code>. New jurisdictions appear in this list.</p>
+</fieldset>
+<fieldset class="group">
+<legend>Tax year</legend>
+<div class="chips" id="years"></div>
+<p class="hint" id="year-note" role="status"></p>
+</fieldset>
+<fieldset class="group">
+<legend>Filing type</legend>
+<div class="cards cards-2" id="filing-types"></div>
+</fieldset>
+</section>
+
+<section class="panel" data-step="3" aria-labelledby="h-3" hidden>
+<p class="eyebrow">Step 3 of 6</p>
+<h1 id="h-3" tabindex="-1">GST, HST and QST</h1>
+<p class="lede">Tell Fisca whether you are registered to collect sales tax.</p>
+<div class="infobox" id="sales-facts"></div>
+<div class="option">
+<label class="switch">
+<input type="checkbox" role="switch" id="registered" name="gst_hst_qst_registered">
+<span class="track" aria-hidden="true"></span>
+<span class="switch-body"><strong id="registered-label">Registered for sales tax</strong><span class="hint">Turn this on if you hold a sales tax registration number for this tax year.</span></span>
+</label>
+</div>
+</section>
+
+<section class="panel" data-step="4" aria-labelledby="h-4" hidden>
+<p class="eyebrow">Step 4 of 6</p>
+<h1 id="h-4" tabindex="-1">Deductions and options</h1>
+<p class="lede">Turn on what applies to you. Every amount below is optional and you can add it later.</p>
+
+<div class="option">
+<label class="switch">
+<input type="checkbox" role="switch" id="home-office" name="home_office">
+<span class="track" aria-hidden="true"></span>
+<span class="switch-body"><strong>Home office</strong><span class="hint">Claim the business use of your home.</span></span>
+</label>
+<div class="details" id="home-details" hidden>
+<p class="details-title">Business share of your home</p>
+<div class="grid-2">
+<label class="field"><span>Office area</span><input type="text" inputmode="decimal" id="ho-office-area" placeholder="150" aria-describedby="share-out"></label>
+<label class="field"><span>Whole home area</span><input type="text" inputmode="decimal" id="ho-home-area" placeholder="1000" aria-describedby="share-out"></label>
+</div>
+<p class="hint" id="share-out" role="status">Use the same unit for both areas (sq ft or sq m).</p>
+<p class="details-title">Household expenses for the year (CAD)</p>
+<div class="grid-3" id="home-fields"></div>
+<p class="hint" id="home-qc-note" hidden>Quebec (TP-80) allows the business share of heating and electricity in full, and 50% of the business share of the other home expenses. Fisca applies this rule.</p>
+</div>
+</div>
+
+<div class="option">
+<label class="switch">
+<input type="checkbox" role="switch" id="vehicle" name="vehicle">
+<span class="track" aria-hidden="true"></span>
+<span class="switch-body"><strong>Vehicle expenses</strong><span class="hint">Record vehicle costs as transactions in the <code>vehicle</code> category (T2125 line 9281).</span></span>
+</label>
+</div>
+
+<div class="option">
+<label class="switch">
+<input type="checkbox" role="switch" id="cca" name="cca_enabled">
+<span class="track" aria-hidden="true"></span>
+<span class="switch-body"><strong>Capital cost allowance (CCA)</strong><span class="hint">Depreciate equipment, computers, software and vehicles by CCA class.</span></span>
+</label>
+<div class="details" id="cca-details" hidden>
+<p class="details-title">Capital assets</p>
+<div id="assets"></div>
+<button type="button" class="btn btn-ghost btn-small" id="add-asset">Add a capital asset</button>
+</div>
+</div>
+
+<div class="option">
+<label class="switch">
+<input type="checkbox" role="switch" id="multi-currency" name="multi_currency">
+<span class="track" aria-hidden="true"></span>
+<span class="switch-body"><strong>Multi-currency</strong><span class="hint">Income or expenses in a foreign currency. Each transaction carries a <code>currency</code> and an <code>fx_rate</code> to convert it to CAD.</span></span>
+</label>
+</div>
+</section>
+
+<section class="panel" data-step="5" aria-labelledby="h-5" hidden>
+<p class="eyebrow">Step 5 of 6</p>
+<h1 id="h-5" tabindex="-1">Model harness</h1>
+<p class="lede">Fisca works with any AI harness, and fully without one. The harness changes the prompt and the commands shown beside this form. It does not change the math.</p>
+<fieldset class="group">
+<legend>Target harness</legend>
+<div class="cards cards-2" id="harnesses"></div>
+</fieldset>
+<p class="note">A cloud model receives your prompts and every file its harness reads. Run <code>fisca privacy-scan .</code> before you share a file. See <code>PRIVACY.md</code>.</p>
+</section>
+
+<section class="panel" data-step="6" aria-labelledby="h-6" hidden>
+<p class="eyebrow">Step 6 of 6</p>
+<h1 id="h-6" tabindex="-1">Review and save</h1>
+<p class="lede">Check your choices, then write the profile to your workspace.</p>
+<dl class="summary" id="summary"></dl>
+<div class="actions">
+<button type="button" class="btn btn-primary" id="save">Save workspace profile</button>
+<button type="button" class="btn btn-ghost" id="download">Download fisca-profile.json</button>
+</div>
+<p class="status" id="save-status" role="status" aria-live="polite" hidden></p>
+<ul class="plain">
+<li>Save writes <code>fisca-profile.json</code> in the workspace that <code>fisca setup</code> serves. It replaces a profile that is already there.</li>
+<li>Save also creates <code>inputs/</code>, <code>workbooks/</code>, <code>exports/</code> and an empty <code>inputs/transactions.csv</code> when they are missing.</li>
+<li>Download gives you the same file. Put it in your workspace folder.</li>
+</ul>
+</section>
+
+<div class="navrow">
+<button type="button" class="btn btn-ghost" id="back" hidden>Back</button>
+<p class="hint gate" id="gate-hint" role="status"></p>
+<button type="button" class="btn btn-primary" id="next">Continue</button>
+</div>
+</form>
+</div>
+
+<aside class="output" aria-label="Live output">
+<div class="tabs" role="tablist" aria-label="Output">
+<button type="button" role="tab" id="tab-json" aria-controls="pane-json" aria-selected="true">Profile</button>
+<button type="button" role="tab" id="tab-cli" aria-controls="pane-cli" aria-selected="false" tabindex="-1">CLI</button>
+<button type="button" role="tab" id="tab-prompt" aria-controls="pane-prompt" aria-selected="false" tabindex="-1">Harness prompt</button>
+</div>
+
+<div class="pane" role="tabpanel" id="pane-json" aria-labelledby="tab-json">
+<div class="pane-head"><span class="file">fisca-profile.json</span><span class="live">Live preview</span><button type="button" class="copy" data-copy="json">Copy</button></div>
+<pre class="code" id="json-preview" tabindex="0"></pre>
+<p class="hint" id="json-note" role="status"></p>
+</div>
+
+<div class="pane" role="tabpanel" id="pane-cli" aria-labelledby="tab-cli" hidden>
+<p class="pane-title">Create the same profile from a terminal</p>
+<div id="cli-init"></div>
+<p class="hint" id="cli-note"></p>
+<p class="pane-title">Then run</p>
+<div id="cli-next"></div>
+</div>
+
+<div class="pane" role="tabpanel" id="pane-prompt" aria-labelledby="tab-prompt" hidden>
+<p class="pane-title" id="prompt-title">Harness</p>
+<p class="hint" id="prompt-hint"></p>
+<div id="prompt-steps"></div>
+</div>
+</aside>
+</main>
+
+<footer class="foot">
+<p><strong>Not tax advice.</strong> Fisca v2 Free is an unofficial estimating tool provided as is, without warranty. Its authors are not accountants. Verify every figure with official CRA / Revenu Quebec / provincial forms or a licensed professional.</p>
+<p>This page is served on 127.0.0.1 only. Local API: <code>GET /api/meta</code> and <code>POST /api/profile</code>.</p>
+</footer>
+</body>
+</html>

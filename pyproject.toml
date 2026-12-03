@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fisca-v2-free"
+version = "2.0.0"
+description = "Public, local-first, cross-harness Canadian tax preparation and bookkeeping stack (CLI, Excel workbooks, statutory law tables, and universal agent skill)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Mr-Godot" }
+]
+keywords = ["tax", "canada", "quebec", "ontario", "bookkeeping", "cli", "agent-skill", "privacy", "local-first"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = [
+  "openpyxl>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+fisca = "fisca_free.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Mr-Godot/fisca-v2-free"
+Repository = "https://github.com/Mr-Godot/fisca-v2-free"
+Issues = "https://github.com/Mr-Godot/fisca-v2-free/issues"
+
+[tool.setuptools.packages.find]
+include = ["fisca_free*"]
+
+[tool.setuptools.package-data]
+"fisca_free" = ["data/laws/*.json", "data/forms/*.json", "setup_ui/*.html", "setup_ui/*.css", "setup_ui/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

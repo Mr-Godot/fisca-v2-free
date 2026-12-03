@@ -1,0 +1,37 @@
+{
+  "jurisdiction": "CA-ON",
+  "name": "Ontario (CRA ON428)",
+  "currency": "CAD",
+  "sales_tax": {"type": "HST", "hst_rate": "0.13", "combined_rate": "0.13"},
+  "federal_abatement_rate": "0",
+  "sources": {
+    "on428": "CRA Form ON428 Ontario Tax (5006-C), https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+    "ohp": "Ontario Health Premium (ON428 Part C), https://www.ontario.ca/page/health-premium"
+  },
+  "ohp_tiers": [
+    {"from": "20000", "to": "25000", "base": "0", "rate": "0.06", "cap": "300"},
+    {"from": "25000", "to": "36000", "base": "300", "rate": "0", "cap": "300"},
+    {"from": "36000", "to": "38500", "base": "300", "rate": "0.06", "cap": "450"},
+    {"from": "38500", "to": "48000", "base": "450", "rate": "0", "cap": "450"},
+    {"from": "48000", "to": "48600", "base": "450", "rate": "0.25", "cap": "600"},
+    {"from": "48600", "to": "72000", "base": "600", "rate": "0", "cap": "600"},
+    {"from": "72000", "to": "72600", "base": "600", "rate": "0.25", "cap": "750"},
+    {"from": "72600", "to": "200000", "base": "750", "rate": "0", "cap": "750"},
+    {"from": "200000", "to": "200600", "base": "750", "rate": "0.25", "cap": "900"},
+    {"from": "200600", "to": null, "base": "900", "rate": "0", "cap": "900"}
+  ],
+  "years": {
+    "2024": {
+      "brackets": [["51446", "0.0505"], ["102894", "0.0915"], ["150000", "0.1116"], ["220000", "0.1216"], [null, "0.1316"]],
+      "credit_rate": "0.0505",
+      "bpa": "12399",
+      "surtax": {"tier1_threshold": "5554", "tier1_rate": "0.20", "tier2_threshold": "7108", "tier2_rate": "0.36"}
+    },
+    "2025": {
+      "brackets": [["52886", "0.0505"], ["105775", "0.0915"], ["150000", "0.1116"], ["220000", "0.1216"], [null, "0.1316"]],
+      "credit_rate": "0.0505",
+      "bpa": "12747",
+      "surtax": {"tier1_threshold": "5710", "tier1_rate": "0.20", "tier2_threshold": "7307", "tier2_rate": "0.36"}
+    }
+  }
+}

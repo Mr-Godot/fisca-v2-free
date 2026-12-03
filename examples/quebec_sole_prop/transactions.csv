@@ -1,0 +1,16 @@
+date,description,amount,kind,category,currency,fx_rate,business_share,gst,qst,hst,receipt,notes
+2025-01-15,Printer paper and toner (Example Office Supply Co.),200.00,expense,supplies,CAD,,1.00,10.00,19.95,0.00,REC-2025-001,Synthetic example row
+2025-01-31,Consulting invoice INV-2025-001 (Example Client A Inc.),10000.00,income,fees,CAD,,1.00,500.00,997.50,0.00,,Synthetic example row
+2025-02-01,Accounting software annual plan (Example Software Ltd.),600.00,expense,software,CAD,,1.00,30.00,59.85,0.00,REC-2025-002,Synthetic example row
+2025-03-01,Home internet service annual total (Example Telecom Inc.),1200.00,expense,internet,CAD,,0.50,60.00,119.70,0.00,REC-2025-003,50% business share applied
+2025-03-31,Consulting invoice INV-2025-002 (Example Client B Inc.),12000.00,income,fees,CAD,,1.00,600.00,1197.00,0.00,,Synthetic example row
+2025-04-15,Client lunch meeting (Example Bistro),200.00,expense,meals,CAD,,1.00,10.00,19.95,0.00,REC-2025-004,50% limit and TP-80 sales cap apply
+2025-05-01,Bookkeeping review (Example Accounting Services),400.00,expense,professional_fees,CAD,,1.00,20.00,39.90,0.00,REC-2025-005,Synthetic example row
+2025-06-30,Consulting invoice INV-2025-003 (Example Client A Inc.),15000.00,income,fees,CAD,,1.00,750.00,1496.25,0.00,,Synthetic example row
+2025-07-01,Cloud hosting annual plan (Example Cloud Services Ltd.),240.00,expense,software,CAD,,1.00,12.00,23.94,0.00,REC-2025-006,Synthetic example row
+2025-09-30,Consulting invoice INV-2025-004 (Example Client B Inc.),13000.00,income,fees,CAD,,1.00,650.00,1296.75,0.00,,Synthetic example row
+2025-10-15,Desk lamp and ergonomic stand (Example Office Co.),150.00,expense,office,CAD,,1.00,7.50,14.96,0.00,REC-2025-007,Synthetic example row
+2025-11-01,Business phone plan annual total (Example Mobile Inc.),720.00,expense,telephone,CAD,,0.80,36.00,71.82,0.00,REC-2025-008,80% business share applied
+2025-11-15,Online directory listing (Example Media Co.),300.00,expense,advertising,CAD,,1.00,15.00,29.93,0.00,REC-2025-009,Synthetic example row
+2025-12-01,Professional liability insurance (Example Insurance Co.),500.00,expense,insurance,CAD,,1.00,0.00,0.00,0.00,REC-2025-010,Insurance premium exempt
+2025-12-15,Consulting invoice INV-2025-005 (Example Client A Inc.),10000.00,income,fees,CAD,,1.00,500.00,997.50,0.00,,Synthetic example row
