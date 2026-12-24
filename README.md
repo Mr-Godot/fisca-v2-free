@@ -11,6 +11,8 @@
 >
 > **License.** Free for personal, educational, and noncommercial use, including preparing your own return. Commercial use (accounting practices, paid tax preparation, paid SaaS, paid redistribution) needs a separate license. Attribution is required. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
+**Estimator only:** this package estimates tax. It does not prepare a complete return, so do not file from its figures.
+
 ## What it does
 
 - Turns a simple transactions CSV and a profile into categorized income, expenses, capital cost allowance (CCA), home office, and GST/HST/QST totals.
