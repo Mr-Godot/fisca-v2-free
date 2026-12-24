@@ -70,7 +70,7 @@ Key rules:
 - **Deduction for workers:** 6% of eligible work income, up to the annual maximum above.
 - **QPP** replaces CPP. The self-employed rate shown is the base rate; the first and second additional contributions follow the same structure as CPP.
 - **QPIP** (parental insurance) applies to self-employment income above the minimum threshold, up to the maximum insurable earnings. Part of the premium is deductible.
-- **Health Services Fund** contribution applies on certain income above thresholds, with a flat amount and caps by income tier. Employment income is excluded from its base. fisca adds the profile's `other_income` to the base and raises the `qc_hsf_employment_income` info flag, because other income may include a salary. The line 201 deduction for workers also applies to employment income, so review both by hand.
+- **Health Services Fund** contribution applies on certain income above thresholds, with a flat amount and caps by income tier. The base is Schedule F line 70: income minus the QPP and QPIP deductions on self-employment income. Employment income is excluded from its base. fisca adds the profile's `other_income` to the base and raises the `qc_hsf_employment_income` info flag, because other income may include a salary. The line 201 deduction for workers also applies to employment income, so review both by hand.
 
 ### T2125 vs TP-80: what Quebec does differently
 

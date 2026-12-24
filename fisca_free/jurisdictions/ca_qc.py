@@ -118,7 +118,8 @@ class QuebecPlugin(JurisdictionPlugin):
         bpa = self.basic_personal_amount(y)
         credits = money(bpa * D(self.year(y)["credit_rate"]))
         income_tax = clamp(tax - credits)
-        hsf = self.health_services_fund(y, total_income)
+        # Schedule F (TP-1.D.F-V) line 70: income minus the Schedule R line 26 and Schedule U / LE-35 deductions.
+        hsf = self.health_services_fund(y, total_income - line_248)
         summary = JurisdictionSummary(code=self.code, name=self.name, taxable_income=net_income,
                                       tax_before_credits=tax, non_refundable_credits=credits,
                                       income_tax=income_tax)
