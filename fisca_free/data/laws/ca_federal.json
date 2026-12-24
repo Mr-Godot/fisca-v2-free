@@ -7,6 +7,7 @@
   "sources": {
     "brackets": "CRA T1 Federal Income Tax Rates (5005-R / 5000-R), https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html",
     "bpa": "CRA Federal Worksheet 5000-D1 Line 30000 Basic Personal Amount, https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+    "bpa_2023": "CRA 2023 Federal Worksheet 5000-D1 (minimum amount $13,520), https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-23e.pdf",
     "cpp": "CRA Canada Pension Plan (CPP and CPP2) contribution rates and maximums, https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
     "t2125": "CRA Guide T4002 Self-employed Business, Professional, Commission, Farming, and Fishing Income, https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002.html"
   },
@@ -60,7 +61,7 @@
       "brackets": [["53359", "0.15"], ["106717", "0.205"], ["165430", "0.26"], ["235675", "0.29"], [null, "0.33"]],
       "credit_rate": "0.15",
       "bpa_max": "15000",
-      "bpa_min": "13521",
+      "bpa_min": "13520",
       "bpa_from": "165430",
       "bpa_to": "235675",
       "cpp": {"ympe": "66600", "exemption": "3500", "base_se": "0.099", "first_se": "0.020", "yampe": null, "second_se": null}

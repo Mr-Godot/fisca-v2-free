@@ -62,9 +62,10 @@ def test_bpa_phase_out_midpoint_is_linear(year):
     assert FED.basic_personal_amount(year, mid) == expected
 
 
-def test_bpa_2023_minimum_is_13521():
-    # CRA Worksheet 5000-D1 (2023): $15,000 maximum minus the $1,479 enhancement.
-    assert FED.basic_personal_amount(2023, Decimal("1000000")) == Decimal("13521")
+def test_bpa_2023_minimum_is_13520():
+    # CRA 2023 Federal Worksheet 5000-D1, line 30000: base amount $13,520.00, supplement $1,480.00.
+    # https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-23e.pdf
+    assert FED.basic_personal_amount(2023, Decimal("1000000")) == Decimal("13520")
 
 
 def test_bpa_2024_known_value():
