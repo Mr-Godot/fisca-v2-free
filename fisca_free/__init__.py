@@ -5,7 +5,7 @@ advice and the authors are not accountants. Always verify every figure with
 the official CRA / Revenu Quebec / provincial forms or a licensed professional.
 """
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 
 DISCLAIMER_SHORT = (
     "NOT TAX ADVICE. Fisca v2 Free is an unofficial estimating tool provided "

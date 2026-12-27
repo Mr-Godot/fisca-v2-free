@@ -4,7 +4,7 @@ description: Local-first Canadian sole-proprietor bookkeeping and tax preparatio
 license: CC-BY-NC-SA-4.0
 compatibility: Requires Python 3.11+ and the fisca CLI (pip install -e . from the repository). Works offline. No network access needed.
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
   repository: "https://github.com/Mr-Godot/fisca-v2-free"
   jurisdictions: "CA-FED 2018-2025, CA-QC 2018-2025, CA-ON 2024-2025"
 ---

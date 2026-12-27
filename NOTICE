@@ -37,7 +37,7 @@ repository. Use the form that fits your situation.
 2. Articles, blog posts, videos, courses, and academic work
    Cite the project using CITATION.cff. Plain-text form:
 
-     Mr-Godot. fisca-v2-free (Version 2.0.0) [Computer software].
+     Mr-Godot. fisca-v2-free (Version 2.0.1) [Computer software].
      https://github.com/Mr-Godot/fisca-v2-free
 
    BibTeX form:
@@ -45,7 +45,7 @@ repository. Use the form that fits your situation.
      @software{fiscav2free,
        author  = {{Mr-Godot}},
        title   = {fisca-v2-free},
-       version = {2.0.0},
+       version = {2.0.1},
        url     = {https://github.com/Mr-Godot/fisca-v2-free}
      }
 

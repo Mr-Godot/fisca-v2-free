@@ -121,7 +121,7 @@ Read [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), and [DISCLAIMER.md](D
 
 Cite with [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button), or use:
 
-> Mr-Godot. *fisca-v2-free* (Version 2.0.0) [Computer software]. https://github.com/Mr-Godot/fisca-v2-free
+> Mr-Godot. *fisca-v2-free* (Version 2.0.1) [Computer software]. https://github.com/Mr-Godot/fisca-v2-free
 
 Attribution formats for forks, articles, and AI skills are in [NOTICE](NOTICE).
 

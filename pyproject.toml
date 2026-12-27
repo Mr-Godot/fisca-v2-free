@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fisca-v2-free"
-version = "2.0.0"
+version = "2.0.1"
 description = "Public, local-first, cross-harness Canadian tax preparation and bookkeeping stack (CLI, Excel workbooks, statutory law tables, and universal agent skill)."
 readme = "README.md"
 license = { file = "LICENSE" }

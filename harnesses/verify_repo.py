@@ -164,9 +164,9 @@ def check_frontmatter() -> None:
     cff = load_yaml((ROOT / "CITATION.cff").read_text(encoding="utf-8"))
     required = ["cff-version", "message", "title", "authors"]
     ok = isinstance(cff, dict) and all(k in cff for k in required)
-    ok = ok and str(cff.get("cff-version")) == "1.2.0" and str(cff.get("version")) == "2.0.0"
+    ok = ok and str(cff.get("cff-version")) == "1.2.0" and str(cff.get("version")) == "2.0.1"
     ok = ok and cff.get("repository-code") == "https://github.com/Mr-Godot/fisca-v2-free"
-    check(ok, "CITATION.cff is valid YAML with cff-version 1.2.0, version 2.0.0, and the repository URL")
+    check(ok, "CITATION.cff is valid YAML with cff-version 1.2.0, version 2.0.1, and the repository URL")
 
 
 def check_installer() -> None:
